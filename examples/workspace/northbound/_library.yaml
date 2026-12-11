@@ -1,0 +1,10 @@
+docs:
+  - id: q4-plan-2026
+    type: plan
+    period: 2026-Q4
+    topic: growth
+    title: Northbound Q4 Growth & Margin Plan
+    status: current
+    location: https://docs.example.com/northbound-q4-plan
+    projects:
+      - northbound/growth/checkout-express-test

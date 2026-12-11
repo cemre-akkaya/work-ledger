@@ -1,0 +1,32 @@
+# Illustrative agent health register (values are examples only)
+- id: morning-desk
+  name: Morning Desk
+  company: all
+  owner: Lead
+  kind: Agentic
+  purpose: Daily capped list of decisions and drafted messages
+  can_change: Work ledger; posts to private DM
+  human_approval: n/a
+  check:
+    type: log
+    ref: ./logs/morning-desk
+    max_age_hours: 30
+    ok: "RUN_OK"
+    bad:
+      - "Traceback"
+      - "rate_limited"
+- id: weekly-scoreboard
+  name: Weekly Scoreboard
+  company: northbound
+  owner: Growth Lead
+  kind: Scheduled CI
+  purpose: Weekly market performance summary
+  can_change: Read-only; writes report artifact
+  human_approval: n/a
+  check:
+    type: gh
+    repo: your-org/your-repo
+    ref: weekly-scoreboard.yml
+    max_age_hours: 175
+    bad:
+      - "0 rows returned"

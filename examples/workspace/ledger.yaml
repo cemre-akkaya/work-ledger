@@ -1,0 +1,13 @@
+# Example configuration for work-ledger (all names and numbers are illustrative)
+companies:
+  - northbound
+  - kestrel
+stale_days: 14
+desk_limit: 8
+cwd_hints:
+  northbound:
+    - northbound
+    - storefront
+  kestrel:
+    - kestrel
+    - wholesale

@@ -1,0 +1,16 @@
+items:
+  - id: 1
+    type: decide
+    state: open
+    due: 2026-09-24
+    title: Approve Kestrel Q4 3-tier volume rebate cutoffs
+  - id: 2
+    type: send
+    state: open
+    due: 2026-09-22
+    title: Weekly check-in batch to Alex (express checkout readout)
+  - id: 3
+    type: review
+    state: waiting
+    due: 2026-09-26
+    title: Review Northbound welcome flow Email 2 preview link

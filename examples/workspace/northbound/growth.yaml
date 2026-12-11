@@ -1,0 +1,39 @@
+pillar: growth
+name: Paid & Lifecycle Growth
+goal: Scale profitable acquisition while keeping blended MER above 3.2x.
+projects:
+  - id: checkout-express-test
+    title: Express checkout button test on mobile PDP
+    status: measuring
+    owner: Alex
+    started: 2026-09-01
+    next_check: 2026-09-25
+    updated: 2026-09-18
+    measure:
+      kpi: Mobile checkout conversion rate
+      baseline: 2.1%
+      target: 2.4%
+      read_on: 2026-09-25
+    tasks:
+      - task: Pull 14-day Bayesian readout and log verdict
+        owner: Alex
+        due: 2026-09-25
+        done: null
+  - id: welcome-series-v2
+    title: Rewrite 4-email welcome flow with replenishment timing
+    status: active
+    owner: Priya
+    started: 2026-09-10
+    next_check: 2026-09-22
+    updated: 2026-09-18
+    verify: true
+    measure:
+      kpi: 30-day first-to-second order rate
+      baseline: 14%
+      target: 18%
+      read_on: 2026-10-15
+    tasks:
+      - task: Review Email 2 subject line variants
+        owner: Lead
+        check: 2026-09-21
+        done: null

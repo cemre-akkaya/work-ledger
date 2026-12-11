@@ -1,0 +1,16 @@
+pillar: ops
+name: Fulfillment & Catalog Operations
+goal: Keep hero SKU in-stock rate above 97% across regional warehouses.
+projects:
+  - id: stock-cover-guard
+    title: Automate 21-day stock cover check before featuring SKUs in ads
+    status: done
+    owner: Sam
+    started: 2026-08-05
+    updated: 2026-09-02
+    measure:
+      kpi: Ad spend on <14-day stock SKUs
+      baseline: $4,200/mo
+      target: $0/mo
+      read_on: 2026-09-01
+    result: Live since 2026-08-24; zero spend on low-cover SKUs over 14-day check.

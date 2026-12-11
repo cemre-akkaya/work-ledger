@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "work-ledger"
+version = "0.1.0"
+description = "A Git-backed YAML work operating system for executives and AI agents: enforced company -> pillar -> project -> task hierarchy, capped daily Desk, document library, and honest agent health checks."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Cemre Akkaya" }]
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6.0"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/cemre-akkaya/work-ledger"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.4"]
+
+[project.scripts]
+work-ledger = "work_ledger.ledger:main"
+work-ledger-health = "work_ledger.health:main"
+
+[tool.setuptools.packages.find]
+include = ["work_ledger*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP"]
+ignore = ["E501"]

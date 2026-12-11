@@ -1,0 +1,21 @@
+pillar: commercial
+name: Key Accounts & Distribution
+goal: Expand net-30 corporate accounts with >28% contribution margin.
+projects:
+  - id: distributor-tier-pricing
+    title: Roll out 3-tier volume rebate schedule for Q4 renewals
+    status: awaiting-approval
+    owner: Jordan
+    started: 2026-09-12
+    deadline: 2026-09-30
+    updated: 2026-09-18
+    measure:
+      kpi: Gross margin on renewed B2B contracts
+      baseline: 26.5%
+      target: 29.0%
+      read_on: 2026-10-31
+    tasks:
+      - task: Approve rebate tier cutoffs on Desk
+        owner: Lead
+        due: 2026-09-24
+        done: null

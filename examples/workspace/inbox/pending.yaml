@@ -1,0 +1,10 @@
+items:
+  - n: 1
+    state: pending
+    owner: Alex
+    ask: Confirm whether checkout express test stays on through month-end
+    due: 2026-09-25
+    file_to: northbound/growth/checkout-express-test
+    source: slack
+    found: 2026-09-18
+    link: https://slack.example.com/archives/C00000000/p1700000000
